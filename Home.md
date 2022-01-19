@@ -20,9 +20,14 @@ _Etude comparative ; aller voir des sites proposant le même genre de service_
 ## Public, types d'utilisateurs, personae
 _Identifier les acteurs et leurs champs d'action_
 * Visiteur / anonyme / internaute : identifier les utilisateurs non authentifiés
-* Rôles : définition des différents types d'utilisateurs selon les besoins, et les accès aux différentes fonctionnalités
+* Rôles : définition des différents types d'utilisateurs selon les besoins, et les accès aux fonctionnalités spécifiques
 
 ## Principales fonctionnalités
+* Liste des fonctionnalités principales - Exemples :
+  - créer un compte 
+  - s'authentifier
+  - consulter des offres
+  - consulter les informations sur l'entreprise
 
 ## Cas d'utilisation
 
