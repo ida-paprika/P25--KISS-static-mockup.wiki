@@ -24,10 +24,10 @@ _Identifier les acteurs et leurs champs d'action_
 
 ## Principales fonctionnalités
 * Liste des fonctionnalités principales - Exemples :
-  - créer un compte 
-  - s'authentifier
-  - consulter des offres
-  - consulter les informations sur l'entreprise
+- créer un compte 
+- s'authentifier
+- consulter des offres
+- consulter les informations sur l'entreprise
 
 ## Cas d'utilisation
 
