@@ -23,18 +23,35 @@ _Identifier les acteurs et leurs champs d'action_
 * Rôles : définition des différents types d'utilisateurs selon les besoins, et les accès aux fonctionnalités spécifiques
 
 ## Principales fonctionnalités
-- Liste des fonctionnalités principales - Exemples :
+* Liste des fonctionnalités principales - Exemples :
   - créer un compte : seulement les clients (détail, qui peut créer un compte)
   - s'authentifier : les clients et les comptables (différents rôles)
-  - consulter des offres : les visiteurs
-  - consulter les informations sur l'entreprise
+  - consulter les offres d'emploi : les visiteurs
+  - consulter les informations sur l'entreprise : les visiteurs
+  - créer un compte administrateur : l'administrateur
 
 ## Cas d'utilisation
+* Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+* Diagramme(s) UML 
 
 ## Zoning
+* Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+* Zoning des pages
 
 ## Wireframes
+* Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+* Wireframes des pages
 
 ## Site map
+_Cartographie des pages du site web en termes d'écrans (navigation à travers le site)_
+* Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+* Représentation graphique des enchaînements de l'ensemble des écrans de l'application
+* Indication du parcours des utilisateurs d'un écran à l'autre
+(Autres représentations : fichier sitemap.xml, page "Plan du site")
 
 ## Charte graphique
+* Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+* Typographie : choix des polices, et de leurs variantes (italic, bold-bolder...)
+* Codes couleurs : ne pas choisir trop de couleurs, faire un choix de palette en rapport avec le public visé, veiller aux ratios de contrastes
+* Iconographie : icônes, images (Creative Commons - libres de droit)
+* Représentation sous forme de tableau ou d'image
