@@ -8,6 +8,7 @@ _Environ 1 page A4, en anglais, résumé du projet (présentation, gestion, conc
 * Présentation du projet : ce qu'il est, à qui il s'adresse (TPE, PME...), à quoi il correspond.
 * Utilisation fonctionnelle (besoin) : utilisateur visé (niveau commercial - celui qui paye-, et niveau utilisateur réel -celui qui utilise-), outil à destination de qui pour quoi (en fonction des types de profils visés).
 * Type d'application (SaaS...), type d'accès à l'application
+> - blabla
 
 ## Benchmark, étude de la concurrence
 _Etude comparative ; aller voir des sites proposant le même genre de service_
